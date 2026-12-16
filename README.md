@@ -1,2 +1,2 @@
-# gimkit-assets
-A bunch of png assets you can use to customize gimkit via gimloader scripts
+# gimkit-plugins
+A bunch of gimloader scripts to change how your game looks and have some fun.
