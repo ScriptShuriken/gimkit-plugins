@@ -1,6 +1,8 @@
 /**
- * @name CustomPixelatorTexture v2.5
+ * @name CustomPixelatorTexture
  * @description Swaps hotbar icon, weapon spritesheet, and projectile Blob in Gimkit
+ * @version 2.5
+ * @author Evan Ghandi
  */
 
 const RAW_HOTBAR_URL     = "https://raw.githubusercontent.com/ScriptShuriken/gimkit-plugins/main/PixelatorToGun/Gun.png";
